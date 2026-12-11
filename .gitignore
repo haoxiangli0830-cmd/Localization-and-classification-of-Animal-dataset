@@ -1,1 +1,24 @@
-# code explanation
+# Dataset (not redistributed; see README)
+data/
+JPEGImages/
+metadata.json
+
+# Model checkpoints and Kaggle working outputs
+model_parameters/
+*.pt
+*.pth
+
+# Credentials
+kaggle.json
+.env
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+.vscode/
