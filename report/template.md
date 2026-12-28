@@ -3,9 +3,10 @@
 ## How to use this template
 
 Each subsection has three parts:
-- **❓ Question:** answer it in your own words. Your answer *is* the content of that subsection.
-- **🎯 Test link:** the grading questions (G1 to G13 below) that this subsection prepares you for.
-- **🧭 How to answer:** what a complete answer includes, and where in the code to find it.
+- **Question:** answer it in your own words. Your answer *is* the content of that subsection.
+- **Test link:** the grading questions (G1 to G13 below) that this subsection prepares you for.
+- **How to answer:** what a complete answer includes, and where in the code to find it.
+
 
 **Rule for every number:** write it as *value → how it was computed (which set, which formula, how many runs) → what it means*.
 
